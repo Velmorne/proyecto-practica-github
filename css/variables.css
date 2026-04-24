@@ -1,0 +1,11 @@
+:root {
+    --deep-slate: #2F3E46;
+    --deep-slate-light: #354F52;
+    --ivory-cream: #F8F9FA;
+    --ivory-dark: #E9ECEF;
+    
+    --main-font: 'Lora', serif;
+    
+    --radius: 8px;
+    --transition: all 0.3s ease;
+}
